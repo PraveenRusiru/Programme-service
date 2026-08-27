@@ -1,6 +1,6 @@
 spring:
   application:
-    name: Program-service
+    name: program-service
 
   config:
     import: "configserver:"
